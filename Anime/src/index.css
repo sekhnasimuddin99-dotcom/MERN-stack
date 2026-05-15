@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #080808;
+    background-image: url('./b.jpg');
+    color: hwb(192 24% 27%);
+    line-height: 1.6;
+}
+.navbar{
+  background-color: cadetblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100;
+  top: 0;
+  right: 0;
+  left: 0;
+  padding: 10px 20px;
+}
+.logo{
+  background-color: rgb(18, 138, 175);
+  color: rgb(68, 228, 153);
+  padding: 0px 20px;
+  border-radius: 12px;
+  font-style: italic;
+  font-weight: bolder;
+  font-size: 28px;
+}
+.navlink{
+  font-size: 25px;
+  display: flex;
+  gap: 20px;
+  padding: 0px 9px;
+  list-style: none;
+  color: cornflowerblue;
+}
+.navlink li a{
+  color: rgb(129, 63, 129);
+}
+
+.info{
+  text-align: center;
+  color: rgb(197, 218, 80);
+  background-color: rgb(29, 15, 20);
+}
+.he{
+  color: hotpink; 
+}
+.button{
+  border-radius: 10px;
+  border-color: rgba(231, 235, 27, 0.877);
+  color: hotpink;
+  font-size: 22px;
+}
+
+
+.link{
+  list-style: none;
+}
+
+.link li a{
+  color: rgb(86, 241, 86);
+}
+
+.image{
+  text-align: start;
+  align-items: start;
+  border-color: cornflowerblue;
+  color: rgba(163, 16, 119, 0.918);
+  font-size: 28px;
+}
+.about{
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  display: flex;              
+  justify-content: space-between;
+  flex-wrap: nowrap;          
+  margin: 20px;
+  font-size: 20px;
+  text-align: start;
+}
+
+.MENU {
+  color: rgb(221, 77, 77);
+  padding: 0px 25px;
+  flex: 1;                   
+  min-width: 0;               
+}
